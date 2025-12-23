@@ -1,0 +1,8 @@
+node_modules/
+tree.json
+.DS_Store
+*.log
+.env
+.idea/
+.vscode/
+
